@@ -3,97 +3,132 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10102e">
-  <meta name="description" content="Cyprian Hossana Maduabuchi — Web Developer & Cyber Security Engineer. I build modern, responsive and security-minded digital experiences.">
-  <title>Cyprian Hossana Maduabuchi | Developer Portfolio</title>
+  <meta name="theme-color" content="#070b16">
+  <meta name="description" content="Cyprian Hossana Maduabuchi — Web Developer & Cyber Security Engineer. Building secure, modern digital experiences.">
+  <title>Cyprian Hossana | Developer Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="noise"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
-    <a class="brand" href="#home"><span class="brand-mark">CH</span><span>CYPRIAN HOSSANA<small>&lt; Developer /&gt;</small></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <a class="brand" href="#home"><span class="brand-mark">CH</span><span>CYPRIAN<span class="brand-muted">.DEV</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav">
-      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
-      <a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a>
-      <a class="nav-cta" href="#contact">Let's Talk ↗</a>
+      <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
     </nav>
   </header>
 
   <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy reveal">
-        <div class="availability"><i></i> Available for opportunities</div>
-        <p class="eyebrow">WEB DEVELOPMENT <b>•</b> CYBER SECURITY</p>
-        <h1>Hi, I'm <span>Cyprian Hossana<br>Maduabuchi</span></h1>
-        <h2>Web Developer <em>&</em> Cyber Security Engineer</h2>
-        <p class="lead">I design and build modern, responsive websites and web applications while keeping performance, usability and security in mind.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#projects">View My Work <span>↗</span></a><a class="button button-ghost" href="#contact">Contact Me</a></div>
-        <div class="hero-contact"><a href="mailto:cyprianhossana2@gmail.com">✉ cyprianhossana2@gmail.com</a><a href="https://wa.me/2349121366850" target="_blank" rel="noreferrer">◉ WhatsApp</a></div>
+        <div class="availability"><i></i> AVAILABLE FOR OPPORTUNITIES</div>
+        <p class="eyebrow">WEB DEVELOPMENT <b>·</b> CYBER SECURITY</p>
+        <p class="intro-line">Hello, I'm</p>
+        <h1 class="hero-name"><span>Cyprian</span><span class="name-second">Hossana<span class="name-dot">.</span></span></h1>
+        <h2 class="hero-role">Web Developer <span>&</span><br>Cyber Security Engineer</h2>
+        <p class="hero-description">I design and build modern, responsive websites and web applications while keeping performance, usability and security in mind.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↗</span></a><a class="button button-ghost" href="#contact">Get in touch</a></div>
+        <div class="hero-contact"><a href="mailto:cyprianhossana2@gmail.com">✉ &nbsp;cyprianhossana2@gmail.com</a><a href="https://wa.me/2349121366850" target="_blank" rel="noreferrer">◉ &nbsp;WhatsApp</a></div>
       </div>
-      <div class="hero-art reveal">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="hero-glass">
-          <div class="code-top"><span></span><span></span><span></span><small>cyprian.dev</small></div>
-          <div class="code-lines"><p><i>01</i> <b>const</b> developer = {</p><p><i>02</i> &nbsp; name: <strong>'Cyprian Hossana'</strong>,</p><p><i>03</i> &nbsp; role: <strong>'Web Developer'</strong>,</p><p><i>04</i> &nbsp; focus: <strong>'Secure experiences'</strong></p><p><i>05</i> };</p><p class="code-comment">// Build • Secure • Innovate</p></div>
-          <div class="floating-chip chip-one">⌘ &nbsp; Clean Code</div><div class="floating-chip chip-two">✦ &nbsp; Secure by Design</div>
+      <div class="hero-visual reveal">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="core-card">
+          <div class="core-top"><span class="live-dot"></span> DIGITAL CRAFT / 001</div>
+          <div class="monogram">C<span>H</span></div>
+          <div class="core-bottom"><span>BUILD</span><span>SECURE</span><span>INNOVATE</span></div>
         </div>
-        <div class="hero-orb"><span>CH</span></div>
-        <div class="hero-caption">Building<br><b>Secure & Modern</b><br>Web Experiences ↗</div>
+        <div class="float-chip chip-code"><span>&lt;/&gt;</span> Clean code</div>
+        <div class="float-chip chip-shield"><span>◇</span> Secure by design</div>
+        <div class="float-chip chip-stack">HTML · CSS · PHP · JS</div>
+        <div class="visual-caption">CREATING WHAT'S NEXT <span>✳</span></div>
       </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
     </section>
 
     <section class="section-wrap about-section" id="about">
-      <div class="section-heading reveal"><p class="eyebrow">ABOUT ME</p><h2>Passionate About<br><span>Building & Securing</span><br>The Web</h2></div>
-      <div class="about-content reveal"><p>I'm Cyprian Hossana Maduabuchi, a web developer and cyber security engineer who enjoys turning ideas into functional, beautiful and secure digital products.</p><p>I focus on responsive websites, practical web applications, problem-solving and security-minded development.</p><a class="text-link" href="#contact">Let's work together <b>→</b></a></div>
-      <div class="feature-grid">
-        <article class="feature-card reveal"><span>⌘</span><h3>Web Development</h3><p>Modern, responsive and user-friendly websites and web applications.</p></article>
-        <article class="feature-card reveal"><span>◇</span><h3>Cyber Security</h3><p>Security testing, system hardening, networking and risk awareness.</p></article>
-        <article class="feature-card reveal"><span>✦</span><h3>Problem Solver</h3><p>I enjoy turning real-world problems into useful technology.</p></article>
-        <article class="feature-card reveal"><span>↗</span><h3>Fast Learner</h3><p>Always learning new tools, techniques and better ways to build.</p></article>
+      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Curiosity into<br><em>creation.</em></h2></div>
+      <div class="about-content reveal">
+        <p class="about-lead">I'm Cyprian Hossana Maduabuchi, a web developer and cyber security engineer who enjoys turning ideas into functional, beautiful and secure digital products.</p>
+        <p>I focus on responsive websites, practical web applications, problem-solving and security-minded development. I enjoy learning by building, experimenting with new tools and improving every project I work on.</p>
+        <a class="text-link" href="#contact">Let's build something together <span>↗</span></a>
+        <div class="stats"><div><strong>20<span>+</span></strong><small>PROJECTS & BUILDS</small></div><div><strong>2<span>+</span></strong><small>YEARS LEARNING & BUILDING</small></div><div><strong>100<span>%</span></strong><small>COMMITMENT</small></div></div>
       </div>
-      <div class="stats reveal"><div><b>20+</b><span>Projects & Builds</span></div><div><b>2+</b><span>Years Learning & Building</span></div><div><b>100%</b><span>Commitment</span></div><div><b>24/7</b><span>Learning Mindset</span></div></div>
     </section>
 
     <section class="skills-section" id="skills">
       <div class="section-wrap skills-layout">
-        <div class="skills-intro reveal"><p class="eyebrow">MY SKILLS</p><h2>Technologies<br><span>I Work With</span></h2><p>Tools and technologies I use to turn ideas into working digital experiences.</p><div class="skill-note">The skill wheel rotates automatically. Hover or tap a skill to pause it.</div></div>
-        <div class="skill-stage reveal"><div class="skill-wheel" id="skillWheel" aria-label="Rotating technology skills">
-          <div class="skill-node" style="--i:0">HTML5</div><div class="skill-node" style="--i:1">CSS3</div><div class="skill-node" style="--i:2">JavaScript</div><div class="skill-node" style="--i:3">PHP</div><div class="skill-node" style="--i:4">MySQL</div><div class="skill-node" style="--i:5">Bootstrap</div><div class="skill-node" style="--i:6">Tailwind</div><div class="skill-node" style="--i:7">GitHub</div><div class="skill-node" style="--i:8">VS Code</div><div class="skill-node" style="--i:9">Linux</div><div class="skill-node" style="--i:10">Networking</div><div class="skill-node" style="--i:11">Nmap</div><div class="skill-node" style="--i:12">Wireshark</div><div class="skill-node" style="--i:13">Pen Testing</div>
-          <div class="wheel-core"><span>CH</span><small>MY TOOLKIT</small></div>
-        </div></div>
+        <div class="skills-copy reveal"><p class="eyebrow">02 / MY TOOLKIT</p><h2>Skills in<br><em>motion.</em></h2><p>My growing toolkit for turning ideas into polished digital experiences. Move your cursor around the 3D skill field.</p><div class="skill-legend"><span><i class="legend-blue"></i> DEVELOPMENT</span><span><i class="legend-purple"></i> SECURITY</span></div></div>
+        <div class="skill-stage reveal" id="skillStage">
+          <div class="skill-orbit orbit-one"></div><div class="skill-orbit orbit-two"></div><div class="skill-orbit orbit-three"></div>
+          <div class="skill-center"><span>MY</span><strong>STACK</strong><small>LEARN · BUILD · SECURE</small></div>
+          <div class="skill-cloud" id="skillCloud">
+            <div class="skill-ball" data-depth="1.2"><b>5</b><small>HTML</small></div>
+            <div class="skill-ball" data-depth="0.8"><b>3</b><small>CSS</small></div>
+            <div class="skill-ball" data-depth="1.1"><b>JS</b><small>JavaScript</small></div>
+            <div class="skill-ball" data-depth="0.9"><b>₱</b><small>PHP</small></div>
+            <div class="skill-ball" data-depth="1.3"><b>DB</b><small>MySQL</small></div>
+            <div class="skill-ball security" data-depth="0.8"><b>⌘</b><small>Linux</small></div>
+            <div class="skill-ball security" data-depth="1.1"><b>⌁</b><small>Networking</small></div>
+            <div class="skill-ball security" data-depth="0.9"><b>⌖</b><small>Nmap</small></div>
+            <div class="skill-ball security" data-depth="1.2"><b>◈</b><small>Wireshark</small></div>
+            <div class="skill-ball" data-depth="1"><b>G</b><small>Git</small></div>
+            <div class="skill-ball" data-depth="0.8"><b>TW</b><small>Tailwind</small></div>
+            <div class="skill-ball security" data-depth="1.1"><b>⚑</b><small>Pen Testing</small></div>
+          </div>
+          <div class="stage-hint">✦ &nbsp; 3D INTERACTIVE SKILL ORBIT</div>
+        </div>
       </div>
     </section>
 
     <section class="section-wrap projects-section" id="projects">
-      <div class="projects-heading reveal"><div><p class="eyebrow">FEATURED PROJECTS</p><h2>My Recent <span>Work</span></h2><p>Selected projects I've built and designed, showcasing my web development work.</p></div><div class="project-count"><b>05</b><span>PROJECTS</span></div></div>
+      <div class="projects-head reveal"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Ideas made<br><em>real.</em></h2></div><span class="project-count">04 <small>FEATURED PROJECTS</small></span></div>
       <div class="project-grid">
-        <article class="project-card reveal"><div class="project-visual grand"><div class="mock-nav">▰ GRAND CREDIT <span>Features　 How It Works　 Pricing</span></div><div class="grand-body"><small>Trusted by customers worldwide</small><h3>BANKING THAT<br>WORKS <em>FOR YOU</em></h3><div class="bank-card"><small>Total Balance</small><b>$256,563.80</b><span>GRAND CREDIT PREMIUM</span></div></div><span class="visual-tag">WEBSITE CONCEPT</span></div><div class="project-info"><div><small>WEBSITE</small><h3>Grand Credit</h3></div><span class="project-arrow">↗</span><p>A modern banking website concept focused on secure transactions, dashboards and financial analytics.</p><div class="project-tags"><span>UI Design</span><span>Web Design</span></div></div></article>
-        <article class="project-card reveal"><div class="project-visual fixora"><div class="fixora-brand">✦ Fixora</div><div class="fixora-panel"><small>Trusted professionals, anywhere</small><h3>Find Trusted<br>Professionals</h3><div class="fixora-pills"><span>Electrician</span><span>Plumber</span><span>Mechanic</span><span>AC Repair</span></div></div><span class="visual-tag">WEB APP</span></div><div class="project-info"><div><small>WEB APP</small><h3>Fixora</h3></div><span class="project-arrow">↗</span><p>A professional services marketplace connecting users with trusted electricians, plumbers, mechanics and other experts.</p><div class="project-tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div></div></article>
-        <article class="project-card reveal"><div class="project-visual dabby" style="background-image:url('assets/dabby-designs-poster.jpg')"><span class="play-indicator">▶</span><span class="visual-tag">VIDEO DEMO</span></div><div class="project-info"><div><small>WEBSITE · VIDEO DEMO</small><h3>Dabby Designs</h3></div><button class="project-arrow watch-button" data-video="dabby" aria-label="Watch Dabby Designs demo">▶</button><p>A premium fashion and tailoring website showcasing elegant collections, bridal wear and ready-to-wear designs.</p><div class="project-tags"><span>Web Design</span><span>E-commerce</span></div><button class="watch-link" data-video="dabby">Watch Demo <b>↗</b></button></div></article>
-        <article class="project-card reveal"><div class="project-visual heal"><div class="heal-title">3D HEAL~SPACE</div><div class="heal-globe">✧</div><div class="frequency">PICK A FREQUENCY</div><span class="visual-tag">VISUAL CONCEPT</span></div><div class="project-info"><div><small>WEBSITE</small><h3>3D Heal~Space</h3></div><span class="project-arrow">↗</span><p>A frequency and wellness website concept built around an immersive visual experience and interactive frequency selection.</p><div class="project-tags"><span>3D Visuals</span><span>Web Design</span></div></div></article>
-        <article class="project-card reveal"><div class="project-visual buchi" style="background-image:url('assets/buchifix-poster.jpg')"><span class="play-indicator">▶</span><span class="visual-tag">VIDEO DEMO</span></div><div class="project-info"><div><small>WEB APP · VIDEO DEMO</small><h3>BuchiFix</h3></div><button class="project-arrow watch-button" data-video="buchi" aria-label="Watch BuchiFix demo">▶</button><p>A service marketplace experience for posting jobs, receiving offers and connecting customers with professionals.</p><div class="project-tags"><span>Web App</span><span>Marketplace</span></div><button class="watch-link" data-video="buchi">Watch Demo <b>↗</b></button></div></article>
+        <article class="project-card project-one reveal">
+          <div class="project-art art-credit" data-preview="image"><div class="art-top"><span>GRAND / CREDIT</span><span>↗</span></div><div class="bank-card"><small>ACCOUNT OVERVIEW</small><strong>$256,563.80</strong><div class="card-lines"><i></i><i></i><i></i></div></div><div class="art-index">01</div></div>
+          <div class="project-meta"><div><small>WEBSITE · FINTECH CONCEPT</small><h3>Grand Credit</h3><p>A modern banking website concept focused on secure transactions, dashboards and financial analytics.</p><a class="demo-button" href="#" data-preview="image" data-title="Grand Credit">View live demo <span>↗</span></a></div></div>
+        </article>
+        <article class="project-card project-two reveal">
+          <div class="project-art art-buchi"><div class="art-top"><span>BUCHIFIX / SERVICES</span><span>↗</span></div><div class="fix-mark">B<span>F</span></div><div class="fix-lines"><i></i><i></i><i></i></div><div class="art-index">02</div></div>
+          <div class="project-meta"><div><small>WEB APP · MARKETPLACE</small><h3>BuchiFix</h3><p>A services marketplace connecting customers with trusted professionals for everyday jobs and repairs.</p><a class="demo-button" href="assets/buchifix-demo.mp4" data-video="assets/buchifix-demo.mp4" data-title="BuchiFix">View live demo <span>↗</span></a></div></div>
+        </article>
+        <article class="project-card project-three reveal">
+          <div class="project-art art-dabby"><div class="art-top"><span>DABBY / ATELIER</span><span>↗</span></div><div class="fashion-type">DABBY<br><i>DESIGNS</i></div><div class="fashion-shape"></div><div class="art-index">03</div></div>
+          <div class="project-meta"><div><small>WEBSITE · FASHION</small><h3>Dabby Designs</h3><p>A premium fashion and tailoring website showcasing elegant collections, bridal wear and ready-to-wear designs.</p><a class="demo-button" href="assets/dabby-designs-demo.mp4" data-video="assets/dabby-designs-demo.mp4" data-title="Dabby Designs">View live demo <span>↗</span></a></div></div>
+        </article>
+        <article class="project-card project-four reveal">
+          <div class="project-art art-heal"><div class="art-top"><span>HEAL / SPACE</span><span>↗</span></div><div class="heal-rings"><i></i><i></i><i></i><b>ॐ</b></div><div class="heal-label">FIND YOUR FREQUENCY</div><div class="art-index">04</div></div>
+          <div class="project-meta"><div><small>WEBSITE · 3D EXPERIENCE</small><h3>3D Heal~Space</h3><p>A frequency and wellness website concept built around immersive visuals and interactive frequency selection.</p><a class="demo-button" href="#" data-preview="image" data-title="3D Heal~Space">View live demo <span>↗</span></a></div></div>
+        </article>
       </div>
+      <p class="project-note">Video walkthroughs are available for BuchiFix and Dabby Designs. The other project cards currently show image previews.</p>
     </section>
-
-    <section class="services-section" id="services"><div class="section-wrap"><div class="section-heading reveal"><p class="eyebrow">WHAT I CAN DO</p><h2>Build. Secure. <span>Improve.</span></h2></div><div class="service-grid">
-      <article class="service-card reveal"><b>01</b><h3>Website Development</h3><p>Responsive business websites, landing pages and personal brands.</p></article>
-      <article class="service-card reveal"><b>02</b><h3>Web Applications</h3><p>Interactive experiences and practical applications using modern web technologies.</p></article>
-      <article class="service-card reveal"><b>03</b><h3>Security Mindset</h3><p>Security-aware development, networking concepts, testing and system hardening.</p></article>
+    <div class="demo-modal" id="demoModal" aria-hidden="true">
+      <div class="demo-backdrop" data-close></div>
+      <div class="demo-dialog" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+        <div class="demo-modal-head"><strong id="demoTitle">Project demo</strong><button type="button" class="demo-close" aria-label="Close demo" data-close>×</button></div>
+        <video id="demoVideo" controls playsinline preload="metadata"></video>
+        <div class="image-demo" id="imageDemo">This project currently has an image preview only. A live website link can be added when it is published.</div>
+      </div>
+    </div>
+    <section class="services-section" id="services"><div class="section-wrap"><div class="section-heading reveal"><p class="eyebrow">04 / WHAT I DO</p><h2>Build. Secure.<br><em>Improve.</em></h2></div><div class="service-list">
+      <article class="service-row reveal"><span class="service-num">01</span><div><h3>Website Development</h3><p>Responsive business websites, landing pages and personal brands.</p></div><span class="service-icon">↗</span></article>
+      <article class="service-row reveal"><span class="service-num">02</span><div><h3>Web Applications</h3><p>Interactive experiences and practical applications using modern web technologies.</p></div><span class="service-icon">⌘</span></article>
+      <article class="service-row reveal"><span class="service-num">03</span><div><h3>Security-minded Development</h3><p>Security-aware development, networking concepts, testing and system hardening.</p></div><span class="service-icon">◇</span></article>
     </div></div></section>
 
-    <section class="section-wrap security-section"><div class="security-card reveal"><div><p class="eyebrow">CYBER SECURITY FOCUS</p><h2>Security isn't<br><span>an afterthought.</span></h2><p>I aim to build software that is useful, reliable and security-conscious from the start.</p></div><div class="security-list"><span>✓ Web Application Security</span><span>✓ Network Security</span><span>✓ Vulnerability Assessment</span><span>✓ Ethical Hacking Learning</span><span>✓ System Hardening</span><span>✓ Security Best Practices</span></div></div></section>
+    <section class="section-wrap security-section"><div class="security-panel reveal"><div><p class="eyebrow">05 / CYBER SECURITY FOCUS</p><h2>Security isn't<br>an <em>afterthought.</em></h2><p>I aim to build software that is useful, reliable and security-conscious from the start.</p></div><div class="security-tags"><span>WEB APPLICATION SECURITY</span><span>NETWORK SECURITY</span><span>VULNERABILITY ASSESSMENT</span><span>ETHICAL HACKING LEARNING</span><span>SYSTEM HARDENING</span><span>SECURITY BEST PRACTICES</span></div><div class="security-glow"></div></div></section>
 
-    <section class="contact-section" id="contact"><div class="section-wrap contact-layout"><div class="reveal"><p class="eyebrow">LET'S CONNECT</p><h2>Get In <span>Touch</span></h2><p>Have a project in mind? Let's work together.</p><a class="contact-line" href="mailto:cyprianhossana2@gmail.com">✉ <span><small>Email</small>cyprianhossana2@gmail.com</span><b>↗</b></a><a class="contact-line" href="https://wa.me/2349121366850" target="_blank" rel="noreferrer">◉ <span><small>WhatsApp</small>+234 912 136 6850</span><b>↗</b></a></div>
-      <form class="contact-form reveal" id="contactForm"><label>Your Name<input name="name" required placeholder="Enter your name"></label><label>Your Email<input name="email" type="email" required placeholder="Enter your email"></label><label>Your Message<textarea name="message" rows="4" required placeholder="Tell me about your project"></textarea></label><button class="button button-primary" type="submit">Send Message ↗</button><small>This form opens your email app to send your message.</small></form>
+    <section class="contact-section" id="contact"><div class="section-wrap contact-layout"><div class="reveal"><p class="eyebrow">06 / LET'S CONNECT</p><h2>Have an idea?<br><em>Let's make it.</em></h2><p class="contact-intro">Have a project in mind or want to talk about an opportunity? My inbox is open.</p><a class="contact-detail" href="mailto:cyprianhossana2@gmail.com"><span>✉</span><div><small>EMAIL ME</small><strong>cyprianhossana2@gmail.com</strong></div><b>↗</b></a><a class="contact-detail" href="https://wa.me/2349121366850" target="_blank" rel="noreferrer"><span>◉</span><div><small>WHATSAPP</small><strong>+234 912 136 6850</strong></div><b>↗</b></a></div>
+      <form class="contact-form reveal" id="contactForm"><label for="name">YOUR NAME</label><input id="name" name="name" placeholder="What should I call you?" required><label for="email">YOUR EMAIL</label><input id="email" name="email" type="email" placeholder="you@example.com" required><label for="message">YOUR MESSAGE</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about your project..." required></textarea><button class="button button-primary" type="submit">Send message <span>↗</span></button><small class="form-note">This form opens your email app to send the message.</small></form>
     </div></section>
   </main>
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">CH</span><span>CYPRIAN HOSSANA<small>&lt; Developer /&gt;</small></span></a><p>Build • Secure • Innovate</p><small>© <span id="year"></span> Cyprian Hossana Maduabuchi</small></footer>
-
-  <div class="video-modal" id="videoModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-head"><div><small>PROJECT WALKTHROUGH</small><h3 id="modalTitle">Project Demo</h3></div><button class="modal-close" aria-label="Close video" data-close>×</button></div><video id="demoVideo" controls playsinline preload="metadata"></video></div></div>
+  <footer class="footer"><div class="section-wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">CH</span><span>CYPRIAN<span class="brand-muted">.DEV</span></span></a><p>BUILD <b>·</b> SECURE <b>·</b> INNOVATE</p><span>© <span id="year"></span> Cyprian Hossana Maduabuchi</span></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
